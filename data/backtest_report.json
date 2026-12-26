@@ -1,0 +1,88 @@
+{
+  "dataset": "ForecastBench 2024-07-21 human_super_individual subset (prediction markets)",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Forecasting Research Institute, ForecastBench Datasets (CC-BY-SA-4.0)",
+  "question_count": 57,
+  "positive_rate": 0.2632,
+  "by_source": {
+    "infer": 10,
+    "manifold": 16,
+    "metaculus": 9,
+    "polymarket": 22
+  },
+  "trim_frac": 0.1,
+  "n_folds": 5,
+  "oof_selected_d_per_fold": [
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    1.0
+  ],
+  "recommended_extremize_d": 0.8,
+  "metrics": {
+    "naive_prior_50pct": {
+      "brier": 0.25,
+      "log_score": -0.69315,
+      "ece_10": 0.23684,
+      "peer_log_delta_vs_median": -0.4309
+    },
+    "single_forecaster_avg_raw": {
+      "brier": 0.09555,
+      "log_score": -0.31805,
+      "log_score_clamped_005_995": -0.30834
+    },
+    "crowd_median_clamped": {
+      "brier": 0.08303,
+      "log_score": -0.26337,
+      "ece_10": 0.10544,
+      "peer_log_delta_vs_median": -0.00113
+    },
+    "linear_mean_pool": {
+      "brier": 0.08439,
+      "log_score": -0.26067,
+      "ece_10": 0.1202,
+      "peer_log_delta_vs_median": 0.00158
+    },
+    "trimmed_logit_d1": {
+      "brier": 0.08473,
+      "log_score": -0.27027,
+      "ece_10": 0.10364,
+      "peer_log_delta_vs_median": -0.00803
+    },
+    "trimmed_logit_oof_extremized": {
+      "brier": 0.08303,
+      "log_score": -0.2739,
+      "ece_10": 0.12106,
+      "peer_log_delta_vs_median": -0.01165
+    }
+  },
+  "metaculus_only_subset": {
+    "n": 9,
+    "naive_prior": {
+      "brier": 0.25,
+      "log_score": -0.69315,
+      "ece_10": 0.16667,
+      "peer_log_delta_vs_median": -0.55541
+    },
+    "linear_mean_pool": {
+      "brier": 0.03866,
+      "log_score": -0.14141,
+      "ece_10": 0.11191,
+      "peer_log_delta_vs_median": -0.00367
+    },
+    "trimmed_logit_d1": {
+      "brier": 0.03584,
+      "log_score": -0.12577,
+      "ece_10": 0.09807,
+      "peer_log_delta_vs_median": 0.01197
+    },
+    "trimmed_logit_oof_extremized": {
+      "brier": 0.03651,
+      "log_score": -0.1353,
+      "ece_10": 0.10762,
+      "peer_log_delta_vs_median": 0.00244
+    }
+  },
+  "note": "Evaluated on real ForecastBench 2024-07-21 individual human superforecaster panels with zero fabricated LLM numbers. Unauthenticated Metaculus API calls return null resolution/aggregation fields under Metaculus Restricted tier, so ForecastBench (CC-BY-SA-4.0) supplies reproducible ground-truth outcomes and individual predictions."
+}
